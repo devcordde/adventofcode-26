@@ -1,4 +1,4 @@
-# adventofcode-25
+# adventofcode-26
 
 Ein Sammel-Repository für [Advent of Code 2026](https://adventofcode.com/2026)-Lösungen von Mitgliedern der deutschen [DevCord](https://discord.gg/devcordde)-Discord-Community.
 
@@ -10,9 +10,11 @@ Hier ist eine Liste mit allen von Beitragenden verwendeten Programmiersprachen u
 
 Here is a list of all programming languages used by the contributors and the days that were solved with them:
 
-| Day/Lang                 | Sprache |
-|--------------------------|------|
-| 01 - Dusty Shed     | ❌    | 
+| Day/Lang                 | Python | Kotlin | Rust | C | COBOL | Julia |
+|--------------------------|--------|--------|------|---|-------|-------|
+| 01 - Dusty Shed          | ✅      | ✅      | ✅    | ✅ | ✅     | ✅     |
+| 02 - Fulminating Farmland | ✅      | ✅      | ❌    | ❌ | ❌     | ❌     |
+| 03 - Foggy Forest        | ✅      | ❌      | ❌    | ❌ | ❌     | ❌     |
 
 ❌   = Keine Lösung / No solution,
 ✅   = Voll gelöst / Fully solved,

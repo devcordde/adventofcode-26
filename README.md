@@ -10,11 +10,12 @@ Hier ist eine Liste mit allen von Beitragenden verwendeten Programmiersprachen u
 
 Here is a list of all programming languages used by the contributors and the days that were solved with them:
 
-| Day/Lang                 | Python | Kotlin | Rust | C | COBOL | Julia |
-|--------------------------|--------|--------|------|---|-------|-------|
-| 01 - Dusty Shed          | ✅      | ✅      | ✅    | ✅ | ✅     | ✅     |
-| 02 - Fulminating Farmland | ✅      | ✅      | ❌    | ❌ | ❌     | ❌     |
-| 03 - Foggy Forest        | ✅      | ❌      | ❌    | ❌ | ❌     | ❌     |
+| Day/Lang                  | Python | Kotlin | Julia | Roc | Rust | C  | COBOL |
+|---------------------------|--------|--------|-------|-----|------|----|-------|
+| 01 - Dusty Shed           | ✅      | ✅      | ✅     | ✅   | ✅    | ✅  | ✅     |
+| 02 - Fulminating Farmland | ✅      | ✅      | ✅     | ✅   | ❌    | ❌  | ❌     |
+| 03 - Foggy Forest         | ✅      | ✅      | ✅     | ✅   | ❌    | ❌  | ❌     |
+| 04 - Perilous Pier        | ✅      | ❌      | ❌     | ❌   | ❌    | ❌  | ❌     |
 
 ❌   = Keine Lösung / No solution,
 ✅   = Voll gelöst / Fully solved,

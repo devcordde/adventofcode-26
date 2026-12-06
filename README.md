@@ -15,7 +15,7 @@ Here is a list of all programming languages used by the contributors and the day
 | 01 - Dusty Shed           | ✅      | ✅      | ✅     | ✅   | ✅    | ✅  | ✅     |
 | 02 - Fulminating Farmland | ✅      | ✅      | ✅     | ✅   | ❌    | ❌  | ❌     |
 | 03 - Foggy Forest         | ✅      | ✅      | ✅     | ✅   | ❌    | ❌  | ❌     |
-| 04 - Perilous Pier        | ✅      | ❌      | ❌     | ❌   | ❌    | ❌  | ❌     |
+| 04 - Perilous Pier        | ✅      | ✅      | ❌     | ✅   | ❌    | ❌  | ❌     |
 
 ❌   = Keine Lösung / No solution,
 ✅   = Voll gelöst / Fully solved,

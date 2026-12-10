@@ -11,14 +11,14 @@ Hier ist eine Liste mit allen von Beitragenden verwendeten Programmiersprachen u
 Here is a list of all programming languages used by the contributors and the days that were solved with them:
 
 | Day/Lang                  | Python | Kotlin | Roc | Julia | Ruby | Rust | C  | COBOL |
-|---------------------------|--------|--------|-----|-------|------|------|----|-------|
+|---------------------------|--------|--------|-------|-------|------|------|----|-------|
 | 01 - Dusty Shed           | ✅      | ✅      | ✅   | ✅     | ✅    | ✅    | ✅  | ✅     |
 | 02 - Fulminating Farmland | ✅      | ✅      | ✅   | ✅     | ✅    | ❌    | ❌  | ❌     |
 | 03 - Foggy Forest         | ✅      | ✅      | ✅   | ✅     | ❌    | ❌    | ❌  | ❌     |
 | 04 - Perilous Pier        | ✅      | ✅      | ✅   | ❌     | ❌    | ❌    | ❌  | ❌     |
 | 05 - Rhythmic Factory     | ✅      | ✅      | ❌   | ❌     | ❌    | ❌    | ❌  | ❌     |
 | 06 - Obscured Airfield    | ✅      | ✅      | ❌   | ❌     | ❌    | ❌    | ❌  | ❌     |
-| 07 - Lava Flows           | ✅      | ❌      | ❌   | ❌     | ❌    | ❌    | ❌  | ❌     |
+| 07 - Lava Flows           | ✅      | ❌      | (✅)   | ❌     | ❌    | ❌    | ❌  | ❌     |
 | 08 - Word Pass            | ✅      | ❌      | ❌   | ❌     | ❌    | ❌    | ❌  | ❌     |
 
 ❌   = Keine Lösung / No solution,
